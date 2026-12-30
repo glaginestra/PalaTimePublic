@@ -24,13 +24,14 @@ Accedé a la web en: [https://palatime.com.ar](https://palatime.com.ar)
 ## 📸 Capturas
 
 ### Página principal
-![Home](./imagenes/home.png)
+![Home](./imagenes/home-img.png)
 
 ### Editor de CV
-![Editor](./imagenes/editor.png)
+![Editor](./imagenes/editor1.png)
+![Editor](./imagenes/editor2.png)
 
 ### Adaptación a oferta laboral
-![Adaptar](./imagenes/adaptar.png)
+![Adaptar](./imagenes/adaptar-img.png)
 
 ## 📄 Nota
 Este repositorio es una versión pública con fines demostrativos.  
