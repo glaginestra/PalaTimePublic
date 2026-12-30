@@ -19,7 +19,7 @@ Palatime es una plataforma moderna diseñada para destacar perfiles profesionale
 - Sincronización en la nube con gestión de sesión segura.
 
 ## 🌐 Sitio
-Accedé a la web en: [https://palatime.com.ar/](https://palatime.com.ar/)
+Accedé a la web en: [https://palatime.com.ar](https://palatime.com.ar)
 
 ## 📸 Capturas
 
