@@ -26,8 +26,10 @@ Accedé a la web en: [https://palatime.com.ar](https://palatime.com.ar)
 ### Página principal
 ![Home](./imagenes/home-img.png)
 
-### Editor de CV
+### Editor de CV con Formulario
 ![Editor](./imagenes/editor1.png)
+
+### Editor de CV con código YAML
 ![Editor](./imagenes/editor2.png)
 
 ### Adaptación a oferta laboral
